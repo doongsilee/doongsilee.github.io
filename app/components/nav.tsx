@@ -39,11 +39,15 @@ export function Navbar() {
     <aside className="bg-transparent px-2 tracking-tight">
       <div className="lg:top-20 lg:sticky flex flex-row justify-between items-baseline">
         <div>
-          <a
-            href="/"
-            className={`${Dohyun.className} font-bold text-2xl md:text-4xl tracking-tight`}
-          >
-            둥실
+          <a href="/" className="flex items-baseline gap-2 md:gap-3">
+            <span
+              className={`${Dohyun.className} font-bold text-2xl md:text-4xl tracking-tight`}
+            >
+              둥실
+            </span>
+            <span className="hidden sm:inline font-medium text-neutral-500 text-sm md:text-base tracking-normal">
+              Hyunwoo Lee
+            </span>
           </a>
         </div>
         <nav
