@@ -73,7 +73,7 @@ export default function Page() {
           <h3 className={`font-light text-sm md:text-3xl md:leading-[150%] tracking-wider text-neutral-600 max-w-4xl ${isVisible ? 'animate-fade-in-up animation-delay-600' : 'opacity-0'
             }`}>
             <span className="block">
-              Hi there! I'm <span className="font-semibold text-neutral-900">Hyunwoo</span>, but you can call me <span className="font-semibold text-neutral-900">Ian</span>.
+              I'm <span className="font-semibold text-neutral-900">Hyunwoo</span>, but you can call me <span className="font-semibold text-neutral-900">Ian</span>.
             </span>
             <span className="block">I'm a software developer and entrepreneur.</span>
             <span className="block">Born in Korea, recently moved to Montreal.</span>
