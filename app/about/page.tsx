@@ -62,9 +62,12 @@ export default function Page() {
           </div>
         </div>
         <div className={`${OutfitFont.className} flex flex-col items-center text-center`}>
-          <h2 className="text-neutral-900 text-4xl md:text-6xl font-bold tracking-tighter leading-none mb-4">
+          <h2 className="text-neutral-900 text-4xl md:text-6xl font-bold tracking-tighter leading-none mb-2">
             Hi! I&apos;m Hyunwoo
           </h2>
+          <p className="text-neutral-600 text-lg md:text-xl font-light tracking-tight mb-4">
+            You can call me <span className="font-semibold text-neutral-900">Ian</span>
+          </p>
           <p className="text-neutral-500 text-xl md:text-2xl font-light tracking-tight mb-8">
             Developer & Entrepreneur
           </p>
