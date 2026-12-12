@@ -30,9 +30,8 @@ export default function Footer() {
     },
     twitter: {
       name: "Twitter",
-      url: "twitter.com/doongsilee",
-      iconUrl:
-        "https://cdn.cms-twdigitalassets.com/content/dam/about-twitter/x/brand-toolkit/logo-black.png.twimg.2560.png",
+      url: "x.com/RyanLee79385082",
+      iconUrl: "/images/x-logo.svg",
     },
   };
   return (
