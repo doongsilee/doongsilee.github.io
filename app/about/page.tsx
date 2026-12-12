@@ -66,7 +66,7 @@ export default function Page() {
             Hi! I&apos;m Hyunwoo
           </h2>
           <p className="text-neutral-600 text-lg md:text-xl font-light tracking-tight mb-4">
-            but you can call me <span className="font-semibold text-neutral-900">Ian</span>
+            You can call me <span className="font-semibold text-neutral-900">Ian</span>
           </p>
           <p className="text-neutral-500 text-xl md:text-2xl font-light tracking-tight mb-8">
             Developer & Entrepreneur

@@ -72,10 +72,14 @@ export default function Page() {
 
           <h3 className={`font-light text-sm md:text-3xl md:leading-[150%] tracking-wider text-neutral-600 max-w-4xl ${isVisible ? 'animate-fade-in-up animation-delay-600' : 'opacity-0'
             }`}>
-            Hi there! I'm <span className="font-semibold text-neutral-900">Hyunwoo</span>, but you can call me <span className="font-semibold text-neutral-900">Ian</span>. I'm a software developer and entrepreneur. Born in Korea, recently moved to Montreal. Want to know more? Check out the About page or reach out via email below.
+            <span className="block">
+              Hi there! I'm <span className="font-semibold text-neutral-900">Hyunwoo</span>, but you can call me <span className="font-semibold text-neutral-900">Ian</span>.
+            </span>
+            <span className="block">I'm a software developer and entrepreneur.</span>
+            <span className="block">Born in Korea, recently moved to Montreal.</span>
           </h3>
 
-          {/* Quick links and Contact */}
+          {/* Quick links */}
           <div className={`flex flex-col gap-6 md:gap-8 mt-2 md:mt-4 ${isVisible ? 'animate-fade-in-up animation-delay-800' : 'opacity-0'}`}>
             <div className="flex gap-2 md:gap-4 flex-wrap">
               <a href="/about" className="group bg-neutral-900 hover:bg-neutral-800 hover:shadow-2xl px-4 md:px-8 py-2 md:py-4 rounded-xl md:rounded-2xl font-bold text-white text-xs md:text-base transition-all hover:-translate-y-1 hover:scale-105 duration-300 flex items-center gap-2 shadow-lg shadow-neutral-200">
@@ -84,16 +88,6 @@ export default function Page() {
 
               <a href="/portfolio" className="group bg-white hover:bg-neutral-50 hover:shadow-2xl px-4 md:px-8 py-2 md:py-4 border-2 border-neutral-900 rounded-xl md:rounded-2xl font-bold text-neutral-900 text-xs md:text-base transition-all hover:-translate-y-1 hover:scale-105 duration-300 shadow-lg shadow-neutral-100">
                 View Portfolio
-              </a>
-            </div>
-
-            <div className="flex flex-col gap-1 md:gap-2 pt-2 md:pt-4">
-              <p className="text-[9px] md:text-[10px] font-black text-neutral-400 uppercase tracking-[0.3em]">contact me</p>
-              <a
-                href="mailto:ryanleehw@gmail.com"
-                className="text-lg md:text-3xl font-light text-neutral-500 hover:text-neutral-900 transition-all duration-300 underline decoration-neutral-200 underline-offset-4 md:underline-offset-8 decoration-1 hover:decoration-neutral-900 hover:decoration-2"
-              >
-                ryanleehw@gmail.com
               </a>
             </div>
           </div>
