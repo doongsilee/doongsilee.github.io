@@ -45,7 +45,7 @@ export function Navbar() {
             >
               둥실
             </span>
-            <span className="hidden sm:inline font-medium text-neutral-500 text-sm md:text-base tracking-normal">
+            <span className="hidden sm:inline font-light text-neutral-500 text-base md:text-xl tracking-tight">
               Hyunwoo Lee
             </span>
           </a>

@@ -72,7 +72,7 @@ export default function Page() {
 
           <h3 className={`font-light text-sm md:text-3xl md:leading-[150%] tracking-wider text-neutral-600 max-w-4xl ${isVisible ? 'animate-fade-in-up animation-delay-600' : 'opacity-0'
             }`}>
-            Hi there! I'm <span className="font-semibold text-neutral-900">Hyunwoo</span>, a software developer and entrepreneur. Born in Korea, recently moved to Montreal. Want to know more? Check out the About page or reach out via email below.
+            Hi there! I'm <span className="font-semibold text-neutral-900">Hyunwoo</span>, but you can call me <span className="font-semibold text-neutral-900">Ian</span>. I'm a software developer and entrepreneur. Born in Korea, recently moved to Montreal. Want to know more? Check out the About page or reach out via email below.
           </h3>
 
           {/* Quick links and Contact */}
